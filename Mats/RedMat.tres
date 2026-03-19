@@ -1,0 +1,4 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://daqewkwb6b1yx"]
+
+[resource]
+albedo_color = Color(0.9999997, 0.24524122, 0.18784547, 1)
